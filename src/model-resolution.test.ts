@@ -33,6 +33,12 @@ describe("resolveModelId (spawn-time resolution)", () => {
 		expect(resolveModelId("opus-5")).toBe("claude-opus-5");
 	});
 
+	test("fable targets claude-fable-5-2; fable-5 pins the old snapshot; opus-5.6 resolves", () => {
+		expect(resolveModelId("fable")).toBe("claude-fable-5-2");
+		expect(resolveModelId("fable-5")).toBe("claude-fable-5");
+		expect(resolveModelId("opus-5.6")).toBe("claude-opus-5-6");
+	});
+
 	test("interactive default follows the opus alias", () => {
 		expect(DEFAULT_INTERACTIVE_MODEL).toBe("opus");
 		expect(resolveModelId(DEFAULT_INTERACTIVE_MODEL)).toBe("claude-opus-5-5");
