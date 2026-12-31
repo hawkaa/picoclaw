@@ -86,8 +86,10 @@ export const DEFAULT_MODEL = "claude-opus-5";
 export const DEFAULT_INTERACTIVE_MODEL = "opus";
 
 export const MODEL_ALIASES: Record<string, string | ModelTarget> = {
-	fable: "claude-fable-5",
+	fable: "claude-fable-5-2",
+	"fable-5": "claude-fable-5",
 	opus: "claude-opus-5-5",
+	"opus-5.6": "claude-opus-5-6",
 	"opus-5.5": "claude-opus-5-5",
 	"opus-5": "claude-opus-5",
 	"opus-4.8": "claude-opus-4-8",
